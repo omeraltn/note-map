@@ -3,7 +3,8 @@ export const ui= {
     form: document.querySelector("aside form"),
     cancelBtn: document.querySelector(" aside #cancel"),
     ul: document.querySelector(" aside ul"),
-    arrow: document.querySelector("aside #arrow")
-
+    arrow: document.querySelector("aside #arrow"),
+    input: document.querySelectorAll(".field input"),
     
+
 };

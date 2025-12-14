@@ -63,6 +63,9 @@ function onMapClick(e) {
 //iptal butonuna tıklayınca aside'ı tekrar eski haline çeviren fonksiyon
 
 ui.cancelBtn.addEventListener("click", () => {
+  //form  iptal edildiğinde required özellikleri tanımlanan elemanlar hata veriyor. bu yüzde formu kaldırmadan önce bu özellikleri kaldıracağız
+  ui.input[0].required=false;
+  ui.input[1].required=false;
   //aside a eklenen add classını kaldır
   ui.aside.classList.remove("add");
 });
@@ -110,7 +113,6 @@ function renderMarker() {
   //notlar içindeki her bir öğe için bir işaretçi ekle const icon = getIcon(item.status);
   notes.map((note) => {
     const titleSize = note.title;
-    console.log(titleSize)
     const icon = getIcon(note.status);
     L.marker(note.coords, { icon }).addTo(layer).bindPopup(`<div class="popup-tittle">${note.title}</div>`);
   });
