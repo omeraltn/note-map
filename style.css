@@ -29,24 +29,24 @@ aside {
   position: fixed;
   z-index: 999999;
   left: 2rem;
-  background-color: rgba(53, 53, 53, 0.7);
+  background-color: rgba(30, 41, 59, 0.85);;
   margin-top: 3rem;
-  height: 70vh ;
+  height: 80% ;
   min-height: min-content;
-  width: 26rem;
+  width: 320px;
   border-radius: 1rem;
   color: white;
   overflow: hidden;
   transition: all 0.5s;
 }
 aside:hover{
-  background-color: rgba( 53, 53, 53, 1);
+  background-color:  rgba(30, 41, 59, 0.95);
 }
 
 aside .head {
   font-family: "Indie Flower", cursive;
   text-align: center;
-  background-color: rgb(53, 53, 53);
+  background-color: rgba(51, 65, 85, 0.9);;
   border-radius: 1rem;
   display: flex;
   align-items: center;
@@ -105,7 +105,7 @@ form .buttons button {
   cursor: pointer;
   padding: 0.8rem;
   border-radius: 1rem;
-  background-color: black;
+  background-color:#2563eb ;;
   color: white;
   font-weight: 600;
   transition: all 0.3s;
@@ -131,8 +131,8 @@ ul {
 ul li {
   display: flex;
   align-items: center;
-  background-color: #575757;
-  padding: 1rem;
+  background-color: #323F54;
+  padding: 1.5rem;
   border-radius: 1rem;
   justify-content: space-between;
   gap: 1rem;
@@ -141,6 +141,12 @@ ul li {
 ul li p{
   font-size: 1.5rem;
   text-transform: capitalize;
+}
+ul li p:nth-child(2){
+  color: #ccc;
+  scale: 0.9;
+  margin-top: 5px;
+  margin-bottom: 5px;
 }
 ul li p:first-child {
   font-family: "Indie Flower", cursive;
